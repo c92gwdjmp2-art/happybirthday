@@ -78,7 +78,7 @@ const CONFIG = {
       lines: [
         "That's what I was going to do.",
         "But then I stopped.",
-        "I realised, I wanted to do something <strong>special</strong>.",
+        "I realised, I wanted to do something <strong>special</strong>because you deserve the best .",
         "Because,",
         "You are Special <span>:)</span>",
       ],
@@ -100,7 +100,7 @@ const CONFIG = {
     {
       type: "profile",
       wishTitle: "Happy Birthday!",
-      wishText: "May the js.prototypes always be with you! ;)",
+      wishText: "you are the best person i now yasmine you are very special for me and i had the best days of my lifes to your side",
     },
     {
       type: "fireworks",
